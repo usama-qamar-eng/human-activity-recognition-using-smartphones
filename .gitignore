@@ -1,0 +1,15 @@
+# Dataset is large and must be downloaded separately; do not commit it to GitHub.
+data/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
