@@ -1,0 +1,12 @@
+windows train/val/test: 5891 / 1461 / 2947
+volunteers train/val/test: 17 / 4 / 9
+channel,mean,std
+body_acc_x,-0.0007,0.1989
+body_acc_y,-0.0003,0.1226
+body_acc_z,-0.0003,0.1090
+body_gyro_x,-0.0008,0.4015
+body_gyro_y,-0.0008,0.3892
+body_gyro_z,-0.0003,0.2651
+total_acc_x,0.8000,0.4194
+total_acc_y,0.0207,0.3831
+total_acc_z,0.0765,0.3767
