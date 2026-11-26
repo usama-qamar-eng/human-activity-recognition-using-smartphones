@@ -1,0 +1,6 @@
+trainable parameters: 46982
+initial loss: 1.8049
+best epoch: 8
+train / val loss at best epoch: 0.1166 / 0.1092
+val accuracy at best epoch: 0.9630
+training time and hardware: 14.0 min on CPU
